@@ -133,7 +133,7 @@ public class Havai2027Plugin extends JavaPlugin {
                             -1.5,
                             random.nextInt(17) - 8
                     );
-                    Firework fw = (Firework) world.spawnEntity(launchLoc, EntityType.FIREWORK_ROCKET);
+                    Firework fw = (Firework) world.spawnEntity(launchLoc, EntityType.FIREWORK);
                     FireworkMeta meta = fw.getFireworkMeta();
                     meta.addEffect(FireworkEffect.builder()
                             .with(FireworkEffect.Type.BALL_LARGE)
@@ -147,7 +147,7 @@ public class Havai2027Plugin extends JavaPlugin {
                 }
 
                 world.spawnParticle(
-                        Particle.FIREWORK_SPARK,
+                        Particle.FIREWORKS_SPARK,
                         lobbyLoc.clone().add(0, 1, 0),
                         25,
                         4.0, 2.5, 4.0,
