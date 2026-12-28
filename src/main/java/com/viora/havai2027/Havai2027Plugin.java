@@ -147,7 +147,7 @@ public class Havai2027Plugin extends JavaPlugin {
                 }
 
                 world.spawnParticle(
-                        Particle.FIREWORK,
+                        Particle.FIREWORK_SPARK,
                         lobbyLoc.clone().add(0, 1, 0),
                         25,
                         4.0, 2.5, 4.0,
